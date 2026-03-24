@@ -1,0 +1,23 @@
+from VectorNd import VectorNd
+
+a = VectorNd(1, 2, 7, 9)
+b = VectorNd(5, 7, 0)
+print(b)
+print(a + b)
+print(a - b)
+print(b * 5)
+print(5 * b)
+print (b / 5)
+print(-b)
+print(abs(b))
+print(a==b)
+print(a!=b)
+print(len(a))
+print(a[3])
+print (a.dot(5))
+print(a.norm())
+print(a.length())
+print(hash(a))
+print(a.__repr__())
+for i in a:
+    print(i)
